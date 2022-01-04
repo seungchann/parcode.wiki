@@ -95,7 +95,6 @@ TAB2 스크린샷 붙여서
 </set>
 ```
 
-
 ***
 
 ### TAB 3 - 티켓 생성 및 불러오기
@@ -106,7 +105,7 @@ TAB2 스크린샷 붙여서
 #### 메인 기술 설명  
 1. 티켓 생성  
 * 사용자가 파티 정보를 하나씩 입력할 때마다 마치 티켓이 인쇄되는 듯한 효과를 구현하였습니다.  
-* 사용자 입력에 대한 반응이 시각적으로 전달되도록 [ObjectAnimator] 클래스를 사용하였습니다.  
+* 사용자 입력에 대한 반응이 시각적으로 전달되도록 [ObjectAnimator](https://developer.android.com/reference/android/animation/ObjectAnimator) 클래스를 사용하였습니다.  
 * 예를 들어, 사용자가 선택한 색상이 크게 강조되는 효과가 다음과 같이 구현되었습니다.  
 ```kotlin
 for(i in 0 .. 3){
@@ -126,4 +125,4 @@ for(i in 0 .. 3){
 * 입력 페이지가 넘어갈 때 마다 티켓이 올라오는 효과는 ViewPager.OnPageChangeListener를 오버라이드하여 구현되었습니다.  
 
 2. 티켓 불러오기  
-* [ZXing] 라이브러리를 이용하여 각 티켓의 정보를 담고 있는 바코드를 생성하고 스캔하는 기능을 구현하였습니다.  
+* [ZXing](https://github.com/journeyapps/zxing-android-embedded) 라이브러리를 이용하여 각 티켓의 정보를 담고 있는 바코드를 생성하고 스캔하는 기능을 구현하였습니다.  
