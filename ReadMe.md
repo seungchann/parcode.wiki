@@ -1,5 +1,5 @@
 # Parcode  
-> Flow 4분반 팀1 (승찬, 수정, 수빈)  
+> Flow Week 1 4분반 팀1  
 
 스크린샷 (Main화면, Tab1, Tab2, Tab3)  
 * 홈 파티를 위한 티켓을 생성해주는 Android 기반 어플리케이션입니다.  
@@ -8,14 +8,20 @@
 * 만들어진 홈 파티 티켓을 저장하고 관리할 수 있습니다.  
 ***
 
-### A. 개발 환경  
+### A. 개발 팀원  
+* UNIST 컴퓨터공학과 [김승찬](https://github.com/seungchann)  
+* 한양대 컴퓨터소프트웨어학부 [이수정](https://github.com/SooJ2)  
+* KAIST 전산학부 [박수빈](https://github.com/psb0623)  
+***
+
+### B. 개발 환경  
 * OS: Android (minSdk: 21, targetSdk: 31)  
 * Language: Kotlin  
 * IDE: Android Studio  
 * Target Device: Galaxy S7  
 ***
 
-### B. 어플리케이션 소개  
+### C. 어플리케이션 소개  
 #### TAB 1 - 연락처    
 TAB1 스크린샷 붙여서
 
@@ -96,8 +102,12 @@ TAB2 스크린샷 붙여서
 ```
 
 ***
+### TAB 3 - 티켓 생성 및 불러오기  
 
-### TAB 3 - 티켓 생성 및 불러오기
+
+
+
+
 #### 기능 설명  
 * 홈파티 이름, 일정, 참가자 등의 정보를 작성하여 티켓을 생성할 수 있습니다.  
 * 이미 만들어진 티켓의 바코드를 스캔하여 데이터를 저장할 수 있습니다.  
